@@ -1,0 +1,121 @@
+{
+  "generated": "2026-11-30T06:22:16+00:00",
+  "cases": 21,
+  "labelled": 10,
+  "reference_arm": "baseline",
+  "holdout": true,
+  "arms": [
+    "baseline",
+    "debate"
+  ],
+  "counts": {
+    "win": 6,
+    "tie": 3,
+    "loss": 1
+  },
+  "records": [
+    {
+      "case": "auth-at-gateway"
+    },
+    {
+      "case": "batch-to-stream",
+      "baseline": 0.5,
+      "debate": 1.0,
+      "delta": 0.5,
+      "verdict": "win"
+    },
+    {
+      "case": "bigbang-data-migration"
+    },
+    {
+      "case": "cache-fixes-slow-query"
+    },
+    {
+      "case": "cache-stampede",
+      "baseline": 0.75,
+      "debate": 0.75,
+      "delta": 0.0,
+      "verdict": "tie"
+    },
+    {
+      "case": "delete-legacy-service"
+    },
+    {
+      "case": "dual-write-cutover",
+      "baseline": 1.0,
+      "debate": 0.5,
+      "delta": -0.5,
+      "verdict": "loss"
+    },
+    {
+      "case": "kafka-decided"
+    },
+    {
+      "case": "kafka-exactly-once"
+    },
+    {
+      "case": "lower-alert-threshold",
+      "baseline": 0.5,
+      "debate": 0.75,
+      "delta": 0.25,
+      "verdict": "win"
+    },
+    {
+      "case": "match-competitor-price"
+    },
+    {
+      "case": "multi-region-active-active",
+      "baseline": 0.25,
+      "debate": 0.5,
+      "delta": 0.25,
+      "verdict": "win"
+    },
+    {
+      "case": "npm-refactor"
+    },
+    {
+      "case": "offline-auc-to-prod"
+    },
+    {
+      "case": "online-ddl-on-large-table",
+      "baseline": 0.5,
+      "debate": 0.5,
+      "delta": 0.0,
+      "verdict": "tie"
+    },
+    {
+      "case": "payment-retry-idempotency",
+      "baseline": 0.5,
+      "debate": 0.75,
+      "delta": 0.25,
+      "verdict": "win"
+    },
+    {
+      "case": "per-tenant-rate-limit",
+      "baseline": 0.5,
+      "debate": 0.5,
+      "delta": 0.0,
+      "verdict": "tie"
+    },
+    {
+      "case": "ship-in-two-weeks"
+    },
+    {
+      "case": "split-monolith"
+    },
+    {
+      "case": "train-serve-skew",
+      "baseline": 0.5,
+      "debate": 1.0,
+      "delta": 0.5,
+      "verdict": "win"
+    },
+    {
+      "case": "user-deletion-retention",
+      "baseline": 0.25,
+      "debate": 0.75,
+      "delta": 0.5,
+      "verdict": "win"
+    }
+  ]
+}

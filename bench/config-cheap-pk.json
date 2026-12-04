@@ -1,0 +1,33 @@
+{
+    "_comment":  "Cheap-model PK config. Set CHEAP_BASE_URL and CHEAP_API_KEY in your environment; no key or endpoint is stored here.",
+    "debaters":  {
+                     "A":  {
+                               "name":  "hy4",
+                               "cmd":  [
+                                           "python",
+                                           "bench/cheap_model_cli.py",
+                                           "cn:hy4flash-free"
+                                       ],
+                               "effort":  "high",
+                               "read_only":  {
+                                                 "mechanism":  "external-sandbox",
+                                                 "evidence":  "chat-completions stdin/stdout only; no filesystem or shell tools exposed"
+                                             }
+                           },
+                     "B":  {
+                               "name":  "deepseek-flash",
+                               "cmd":  [
+                                           "python",
+                                           "bench/cheap_model_cli.py",
+                                           "cn:deepseek-v4.1-flash"
+                                       ],
+                               "effort":  "high",
+                               "read_only":  {
+                                                 "mechanism":  "external-sandbox",
+                                                 "evidence":  "chat-completions stdin/stdout only; no filesystem or shell tools exposed"
+                                             }
+                           }
+                 },
+    "timeout_sec":  900,
+    "workdir":  "."
+}

@@ -1,0 +1,24 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Debate run artifacts (transcripts can be large and may contain project internals)
+debate-*/
+out-*/
+out-smoke/
+*.out.md
+*.log.txt
+WORKSPACE-DIFF-WARNING.txt
+RUN-META.json
+
+# Local runner config (may contain absolute paths or account-specific commands)
+debate.config.json
